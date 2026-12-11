@@ -45,6 +45,10 @@ entities:
         mapping:
           - dps_val: false
             value: idle
+            constraint: preset_mode
+            conditions:
+              - dps_val: boost
+                value: heating
           - dps_val: true
             value: heating
   - entity: number
